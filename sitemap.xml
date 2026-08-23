@@ -1,32 +1,92 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="https://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
 
   <url>
     <loc>https://gc-signature.com/</loc>
-    <lastmod>2026-01-22</lastmod>
-    <changefreq>monthly</changefreq>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gc-signature.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gc-signature.com/en/"/>
+    <lastmod>2026-08-23</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
 
   <url>
-    <loc>https://gc-signature.com/qui-suis-je/</loc>
-    <lastmod>2026-01-22</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.8</priority>
+    <loc>https://gc-signature.com/pieces-montees/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gc-signature.com/pieces-montees/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gc-signature.com/en/pieces-montees/"/>
+    <lastmod>2026-08-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
   </url>
 
   <url>
-    <loc>https://gc-signature.com/pieces-montees/</loc>
-    <lastmod>2026-01-22</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+    <loc>https://gc-signature.com/en/pieces-montees/</loc>
+    <lastmod>2026-08-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
   </url>
 
   <url>
     <loc>https://gc-signature.com/entremets-cocktails/</loc>
-    <lastmod>2026-01-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gc-signature.com/entremets-cocktails/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gc-signature.com/en/entremets-cocktails/"/>
+    <lastmod>2026-08-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+
+  <url>
+    <loc>https://gc-signature.com/tarifs/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gc-signature.com/tarifs/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gc-signature.com/en/tarifs/"/>
+    <lastmod>2026-08-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://gc-signature.com/qui-suis-je/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gc-signature.com/qui-suis-je/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gc-signature.com/en/qui-suis-je/"/>
+    <lastmod>2026-08-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+
+  <url>
+    <loc>https://gc-signature.com/livre-dor/</loc>
+    <lastmod>2026-08-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://gc-signature.com/en/</loc>
+    <lastmod>2026-08-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://gc-signature.com/en/entremets-cocktails/</loc>
+    <lastmod>2026-08-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+
+  <url>
+    <loc>https://gc-signature.com/en/tarifs/</loc>
+    <lastmod>2026-08-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://gc-signature.com/en/qui-suis-je/</loc>
+    <lastmod>2026-08-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
   </url>
 
 </urlset>
