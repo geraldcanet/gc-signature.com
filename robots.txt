@@ -1,4 +1,18 @@
 User-agent: *
 Allow: /
 
+# Pages importantes à indexer en priorité
+Allow: /pieces-montees/
+Allow: /entremets-cocktails/
+Allow: /tarifs/
+Allow: /qui-suis-je/
+Allow: /livre-dor/
+Allow: /en/
+
+# Sitemap
 Sitemap: https://gc-signature.com/sitemap.xml
+
+# Googlebot priorité
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 1
